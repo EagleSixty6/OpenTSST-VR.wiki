@@ -1,3 +1,3 @@
 Welcome to the OpenTSST-VR wiki!
 
-The sources will be uploaded in the mid of September.
+The sources will be uploaded on the 1st of October.
